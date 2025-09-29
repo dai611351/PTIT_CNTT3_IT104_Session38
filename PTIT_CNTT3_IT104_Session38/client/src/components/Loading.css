@@ -1,0 +1,17 @@
+    .loading{
+        width: 100px;
+        height: 100px;
+        border-radius:  50% ;
+        border-left: 5px solid red;
+        border-right: 5px solid green;
+        border-bottom: 5px solid palevioletred;
+        border-top: 5px solid rgb(156, 148, 148);
+        animation: loading 0.5s infinite;
+    }
+    @keyframes loading{
+        0%{
+            transform: rotate(0deg);
+        }100%{
+    transform: rotate(360deg);
+        }
+    }
